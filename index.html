@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sebuah ungkapan perasaan yang tulus dari hatiku untukmu">
+    <title>💕 Untukmu yang Spesial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Firefly Particles -->
+    <div class="fireflies" id="fireflies"></div>
+
+    <!-- ==================== SECTION 1: INTRO ==================== -->
+    <section class="section section-intro" id="sectionIntro">
+        <div class="overlay"></div>
+        <div class="intro-content">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <div class="letter-peek">💌</div>
+                </div>
+            </div>
+            <h1 class="intro-title">
+                <span class="line line-1">Ada sesuatu</span>
+                <span class="line line-2">yang ingin aku sampaikan...</span>
+            </h1>
+            <p class="intro-subtitle">Klik amplop untuk membuka</p>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 2: TIMELINE ==================== -->
+    <section class="section section-timeline hidden" id="sectionTimeline">
+        <div class="section-bg"></div>
+        <div class="container">
+            <h2 class="section-title">
+                <span class="sparkle">✨</span>
+                Perjalanan Perasaanku
+                <span class="sparkle">✨</span>
+            </h2>
+            
+            <div class="timeline">
+                <div class="timeline-item" data-aos="left">
+                    <div class="timeline-icon">🌸</div>
+                    <div class="timeline-card">
+                        <h3>Pertama Kali Bertemu</h3>
+                        <p>Saat pertama kali melihatmu, waktu seakan berhenti. Senyummu begitu hangat, dan aku tahu ada sesuatu yang istimewa tentangmu.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="right">
+                    <div class="timeline-icon">💭</div>
+                    <div class="timeline-card">
+                        <h3>Mulai Mengenalmu</h3>
+                        <p>Setiap percakapan denganmu membuat hariku lebih berwarna. Tawamu, ceritamu, semuanya membuatku semakin ingin mengenalmu lebih dalam.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="left">
+                    <div class="timeline-icon">🦋</div>
+                    <div class="timeline-card">
+                        <h3>Kupu-Kupu di Perutku</h3>
+                        <p>Ada perasaan aneh yang muncul setiap kali bersamamu. Jantungku berdetak lebih cepat, dan aku menyadari... aku mulai jatuh hati padamu.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="right">
+                    <div class="timeline-icon">💝</div>
+                    <div class="timeline-card">
+                        <h3>Aku Yakin Sekarang</h3>
+                        <p>Setelah semua waktu yang kita lalui, aku semakin yakin bahwa perasaan ini nyata. Kamu adalah alasan senyumku setiap hari.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-next glow-btn" id="btnToLetter">
+                <span>Baca Suratku</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 3: LOVE LETTER ==================== -->
+    <section class="section section-letter hidden" id="sectionLetter">
+        <div class="section-bg letter-bg"></div>
+        <div class="container">
+            <div class="letter-paper">
+                <div class="letter-decoration top-left">🌹</div>
+                <div class="letter-decoration top-right">🌹</div>
+                
+                <div class="letter-header">
+                    <span class="letter-date">Hari ini, detik ini</span>
+                </div>
+                
+                <div class="letter-body">
+                    <p class="letter-greeting">Untuk kamu yang selalu ada di pikiranku,</p>
+                    
+                    <p class="letter-paragraph" data-delay="1">
+                        Mungkin kamu akan terkejut membaca ini, tapi aku sudah tidak bisa 
+                        menyimpan perasaan ini lebih lama lagi. Setiap hari yang aku lalui, 
+                        kamu selalu hadir di benakku — saat aku terbangun, saat aku tertidur, 
+                        dan di setiap momen di antaranya.
+                    </p>
+                    
+                    <p class="letter-paragraph" data-delay="2">
+                        Kamu membuatku menjadi orang yang lebih baik. Senyummu memberiku 
+                        semangat, kata-katamu memberiku kekuatan, dan kehadiranmu memberiku 
+                        ketenangan yang tidak pernah aku rasakan sebelumnya.
+                    </p>
+                    
+                    <p class="letter-paragraph" data-delay="3">
+                        Aku tidak butuh bintang di langit, karena matamu sudah cukup 
+                        menerangi duniaku. Aku tidak butuh bunga di taman, karena senyummu 
+                        sudah mekar di hatiku setiap hari.
+                    </p>
+
+                    <p class="letter-paragraph highlight-text" data-delay="4">
+                        Jadi, dengan segala keberanian yang aku punya...
+                    </p>
+                </div>
+                
+                <div class="letter-decoration bottom-left">🌹</div>
+                <div class="letter-decoration bottom-right">🌹</div>
+            </div>
+
+            <button class="btn-next glow-btn" id="btnToConfession">
+                <span>Lanjutkan...</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 4: CONFESSION ==================== -->
+    <section class="section section-confession hidden" id="sectionConfession">
+        <div class="section-bg confession-bg"></div>
+        <div class="container confession-container">
+            <div class="confession-content">
+                <div class="big-heart" id="bigHeart">
+                    <div class="heart-pulse"></div>
+                    <span>❤️</span>
+                </div>
+                
+                <h2 class="confession-text">
+                    <span class="word" style="--i:0">Aku</span>
+                    <span class="word" style="--i:1">Suka</span>
+                    <span class="word" style="--i:2">Kamu</span>
+                </h2>
+                
+                <p class="confession-sub">
+                    Maukah kamu memberiku kesempatan untuk selalu ada di sampingmu?
+                </p>
+
+                <div class="response-buttons">
+                    <button class="btn-response btn-yes" id="btnYes">
+                        <span class="btn-icon">💕</span>
+                        <span>Iya, Mau!</span>
+                    </button>
+                    <button class="btn-response btn-think" id="btnThink">
+                        <span class="btn-icon">🤔</span>
+                        <span>Pikir-pikir dulu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 5: HAPPY ENDING ==================== -->
+    <section class="section section-happy hidden" id="sectionHappy">
+        <div class="section-bg happy-bg"></div>
+        <canvas id="confettiCanvas"></canvas>
+        <div class="container happy-container">
+            <div class="happy-content">
+                <div class="celebration-emoji">🥰</div>
+                <h2 class="happy-title">Yeay! Terima Kasih! 💕</h2>
+                <p class="happy-text">
+                    Kamu baru saja membuat orang paling bahagia di dunia! 
+                    Aku berjanji akan selalu menjaga perasaan ini dan membuat 
+                    setiap harimu penuh dengan kebahagiaan.
+                </p>
+                <div class="happy-hearts">
+                    <span>💖</span><span>💗</span><span>💓</span><span>💞</span><span>💕</span>
+                </div>
+                <p class="happy-promise">
+                    "Terima kasih sudah mau menerimaku. <br>
+                    Mulai sekarang, aku milikmu dan kamu milikku. 🌹"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 6: THINKING ==================== -->
+    <section class="section section-thinking hidden" id="sectionThinking">
+        <div class="section-bg thinking-bg"></div>
+        <div class="container thinking-container">
+            <div class="thinking-content">
+                <div class="thinking-emoji">🥺</div>
+                <h2 class="thinking-title">Tidak apa-apa...</h2>
+                <p class="thinking-text">
+                    Aku mengerti kalau kamu butuh waktu. Perasaanku tidak akan 
+                    berubah, dan aku akan tetap menunggu. Ambil waktumu, 
+                    karena kamu layak mendapatkan yang terbaik.
+                </p>
+                <p class="thinking-quote">
+                    "Yang tulus akan selalu menunggu, <br>
+                    karena cinta sejati tidak mengenal batas waktu. 🌷"
+                </p>
+                <button class="btn-response btn-reconsider" id="btnReconsider">
+                    <span class="btn-icon">💌</span>
+                    <span>Baca lagi dari awal</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Music Toggle -->
+    <button class="music-toggle" id="musicToggle" title="Toggle Music">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <audio id="bgMusic" loop>
+        <source src="https://cdn.pixabay.com/audio/2024/11/29/audio_d4e87dff3f.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
